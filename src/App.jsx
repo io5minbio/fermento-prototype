@@ -1,5 +1,7 @@
 import MfcDashboard from './components/MfcDashboard.jsx'
 
-export default function App() {
+function App() {
   return <MfcDashboard />
 }
+
+export default App
